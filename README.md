@@ -2,7 +2,7 @@
 
 Snowdesk makes snow fall between your windows and pile up on their title bars.
 
-[Download Snowdesk Beta 2](https://github.com/minorbug/Snowdesk-downloads/releases/tag/v0.1.0-beta.2)
+[Download Snowdesk Beta 3](https://github.com/minorbug/Snowdesk-downloads/releases/tag/v0.1.0-beta.3)
 
 Requires a Metal-capable Mac running macOS 15 or later. The download supports
 Apple silicon and Intel Macs.
@@ -20,5 +20,5 @@ To verify the download, save the DMG and its matching `.sha256` file to the
 same folder. Open Terminal in that folder and run:
 
 ```sh
-shasum -a 256 -c Snowdesk-0.1.0-beta.2-universal.dmg.sha256
+shasum -a 256 -c Snowdesk-0.1.0-beta.3-universal.dmg.sha256
 ```
