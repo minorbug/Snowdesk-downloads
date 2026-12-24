@@ -1,8 +1,14 @@
 # Snowdesk for Mac
 
+<img src="images/snowdesk-icon.png" alt="Snowdesk app icon" width="96">
+
 Snowdesk makes snow fall between your windows and pile up on their title bars.
 
 [Download Snowdesk Beta 3](https://github.com/minorbug/Snowdesk-downloads/releases/tag/v0.1.0-beta.3)
+
+Snowdesk lives in the menu bar. Open the snowflake menu to set the wind, snowfall, and pile height.
+
+<img src="images/preferences-light.png" alt="Snowdesk controls in light mode" width="320"> <img src="images/preferences-dark.png" alt="Snowdesk controls in dark mode" width="320">
 
 Requires a Metal-capable Mac running macOS 15 or later. The download supports
 Apple silicon and Intel Macs.
